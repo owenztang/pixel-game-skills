@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D Rain for Games"
+  short_description: "Integrate and verify 2D rain in a game"
+  default_prompt: "使用 $game-2d-rain 给当前游戏选一个可玩的场景，接入世界雨线、水洼落点和踩水反馈，并提供同路线的验证证据。"
