@@ -1,17 +1,19 @@
 # 像素小游戏技能库 · Pixel Game Skills
 
-面向 Web 和 Godot 的像素风小游戏开发。每个技能解决一个制作问题，附可移植实现、适用条件和目标游戏的验收步骤。
+把技能所在的目录交给能读你游戏工程的 Agent，从 `SKILL.md` 开始。技能给它可复制的实现、选型条件和验收方法。
 
-| 技能 | 用途 | 已验证环境 |
-| --- | --- | --- |
-| [game-2d-rain](skills/game-2d-rain/SKILL.md) | 给现有 2D 游戏接入世界坐标雨线、水洼涟漪和踩水反馈 | Canvas 2D / 桌面 WebKit 27.2，Godot 4.7.2 Compatibility |
+## 在自己的游戏里下雨
 
-## 怎么用
+复制这段给 Agent，可以把「雨夜」换成你要的天气：
 
-保留技能目录的结构，把整个目录交给能读取目标项目的 Agent。请它从 `SKILL.md` 开始。以雨景为例：
+> 读 https://github.com/15029035790/pixel-game-skills/tree/main/skills/game-2d-rain 的 SKILL.md。先跑一下我的游戏，在一个现有关卡里加雨夜。用我的场景、水域和相机，接上落水涟漪。固定横视角的大湖可以参考六档 Godot 示例。最后留下同一机位的开关截图和复跑命令。
 
-> 使用 `skills/game-2d-rain/SKILL.md`，在这个游戏的一处可玩关卡加入细雨和水洼涟漪。按现有相机和地表数据接入，用游戏的正常入口录制同走线对照。
+| 项目条件 | 可以直接用的东西 |
+| --- | --- |
+| Web Canvas 2D | [雨丝、水洼涟漪和踩水](skills/game-2d-rain/references/canvas.md) |
+| Godot 4 移动相机或俯视水洼 | [雨丝、水洼涟漪和踩水](skills/game-2d-rain/references/godot.md) |
+| Godot 4 固定横视角和湖面 | [雨夜、雷雨、飘雪、流云映月、极光、流星雨](skills/game-2d-rain/references/godot-weather.md) |
 
-## 以后新增技能和工具
+[打开 SKILL.md](skills/game-2d-rain/SKILL.md) · [Godot 示例工程](skills/game-2d-rain/assets/godot-weather)
 
-技能放在 `skills/<skill-name>/`，其中 `SKILL.md` 是入口，按需附引擎模板、参考资料和验证方法。可独立运行的通用工具放在 `tools/<tool-name>/`，有实际工具时再建目录。每次新增或修订时，在索引记录适用条件和实际验证过的环境。
+技能放在 `skills/<skill-name>/`。每项能力的适用条件和验证环境写在对应说明里。
