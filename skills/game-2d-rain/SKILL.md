@@ -1,6 +1,6 @@
 ---
 name: game-2d-rain
-description: 给现有 2D 游戏接入、调优或复刻雨景，包含随镜头移动的世界雨线、积水内的落点与涟漪、按需踩水反馈。Use to implement or diagnose in-game rain, wet ground, puddle ripples, or layered precipitation. Includes portable Canvas 2D and Godot 4 rain. For a fixed Godot lake view, also use for reflective water, thunderstorm, snow, clouds, aurora, and meteors.
+description: 给现有 2D 游戏接入、调优或复刻雨景，包含随镜头移动的世界雨线、积水内的落点与涟漪、按需踩水反馈。Use to implement or diagnose in-game rain, wet ground, puddle ripples, or layered precipitation. Includes portable Canvas 2D and Godot 4 rain starters for existing maps.
 ---
 
 # 给游戏接入 2D 雨景
@@ -21,8 +21,7 @@ description: 给现有 2D 游戏接入、调优或复刻雨景，包含随镜头
 ## 在目标项目实施
 
 - **Canvas 2D** 读取 [Canvas 接入](references/canvas.md)，可复制 [rain.mjs](assets/canvas/rain.mjs)。
-- **Godot 4，移动相机或俯视水洼** 读取 [Godot 接入](references/godot.md)，可复制 [rain_2d.gd](assets/godot/rain_2d.gd)。
-- **Godot 4，固定横视角和大水面** 读取 [六档天气和湖面倒影](references/godot-weather.md)。先用示例验证目标预设，再接宿主的背景、水线和天空遮罩。
+- **Godot 4** 读取 [Godot 接入](references/godot.md)，可复制 [rain_2d.gd](assets/godot/rain_2d.gd)。
 - **其他 2D 引擎** 保持相同空间和数据合同。优先用引擎已有的粒子、材质、遮罩和音效节点。Unity 可从 [Unity Happy Harvest](https://discussions.unity.com/t/create-2d-special-effects-in-unity-with-the-vfx-graph-and-shader-graph/1646746) 的前后层和后层落地事件入手。
 
 先把一处场景走通。背景雨可以是为可读性画出的雨线，局部落点单独预采样。先判落点是否合法，涟漪扩张时还要裁切。场景已有水面材质时沿用它。需要新增水面时，在原地图数据中先放一两块浅积水，让地纹透出，并由这份轮廓同时支撑渲染与检测。
